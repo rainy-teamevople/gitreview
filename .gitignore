@@ -1,0 +1,27 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# env
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# vercel
+.vercel
+
+# 이 프로젝트(SDD 대시보드)와 무관한 개인 콘텐츠 — 공개 저장소 노출 방지
+.claude/skills/stock-market-analysis/

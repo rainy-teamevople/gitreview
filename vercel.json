@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "src/app/api/validate/route.ts": { "maxDuration": 20 }
+  }
+}
